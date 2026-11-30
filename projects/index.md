@@ -7,7 +7,7 @@ title: Projects
 
 Projects created or contributed to by [@MrSwitch](https://github.com/MrSwitch).
 
-_Generated on 2026-11-23 — do not edit by hand, run `npm run projects`._
+_Generated on 2026-11-30 — do not edit by hand, run `npm run projects`._
 
 ## Contribution history
 
@@ -16,24 +16,24 @@ repositories, aggregated anonymously (`█` public commits, `░` private).
 
 | Year | Commits | Private | Graph |
 | --- | ---: | ---: | :--- |
-| 2026 | 132 | 1793 | `█▊░░░░░░░░░░░░░░░░░░░░░░░▎` |
-| 2025 | 76 | 895 | `█░░░░░░░░░░░▋` |
-| 2024 | 54 | 621 | `▊░░░░░░░░▏` |
-| 2023 | 60 | 555 | `▊░░░░░░░▎` |
-| 2022 | 95 | 654 | `█▎░░░░░░░░▌` |
-| 2021 | 104 | 991 | `█▍░░░░░░░░░░░░▉` |
-| 2020 | 108 | 1178 | `█▍░░░░░░░░░░░░░░░▎` |
-| 2019 | 76 | 706 | `█░░░░░░░░░▏` |
-| 2018 | 63 | 650 | `▉░░░░░░░░▌` |
-| 2017 | 50 | 454 | `▋░░░░░▉` |
-| 2016 | 179 | 377 | `██▍░░░░▉` |
-| 2015 | 761 | 114 | `█████████▉░▌` |
-| 2014 | 740 | 62 | `█████████▋▊` |
-| 2013 | 531 | 117 | `██████▉░▌` |
-| 2012 | 398 | 6 | `█████▏▏` |
-| 2011 | 123 | 132 | `█▋░▊` |
+| 2026 | 133 | 1837 | `█▊░░░░░░░░░░░░░░░░░░░░░░░▎` |
+| 2025 | 76 | 895 | `█░░░░░░░░░░░▍` |
+| 2024 | 54 | 621 | `▋░░░░░░░▉` |
+| 2023 | 60 | 555 | `▊░░░░░░░` |
+| 2022 | 95 | 654 | `█▎░░░░░░░░▎` |
+| 2021 | 104 | 991 | `█▍░░░░░░░░░░░░▋` |
+| 2020 | 108 | 1178 | `█▍░░░░░░░░░░░░░░░` |
+| 2019 | 76 | 706 | `█░░░░░░░░░` |
+| 2018 | 63 | 650 | `▊░░░░░░░░▎` |
+| 2017 | 50 | 454 | `▋░░░░░▊` |
+| 2016 | 179 | 377 | `██▎░░░░▊` |
+| 2015 | 761 | 114 | `█████████▋░▌` |
+| 2014 | 740 | 62 | `█████████▍▊` |
+| 2013 | 531 | 117 | `██████▊░▌` |
+| 2012 | 398 | 6 | `█████▏` |
+| 2011 | 123 | 132 | `█▌░▋` |
 
-**All time:** 3550 public commits · 9305 private contributions · 595 pull requests · 136 issues · 67 reviews
+**All time:** 3551 public commits · 9349 private contributions · 596 pull requests · 136 issues · 67 reviews
 
 
 ```mermaid
@@ -44,11 +44,63 @@ pie showData title Commits by project (top 10)
     "_packages" : 108
     "adorn" : 102
     "node-oauth-shim" : 101
-    "chisenhale.directory" : 56
+    "chisenhale.directory" : 57
     "peer.js" : 55
     "background" : 49
     "Toobify" : 41
 ```
+
+---
+
+## [tricks](https://github.com/MrSwitch/tricks)
+
+Tricks and tips in ES
+
+**Active:** Sept 2015 – Nov 2026
+
+**Links:** [Repository](https://github.com/MrSwitch/tricks) · [Website](https://adodson.com/tricks/) · [Issues](https://github.com/MrSwitch/tricks/issues)
+
+**Languages:**
+
+`██████████████████████████████░`
+
+`JavaScript` 99.1% · `HTML` 0.9%
+
+**My contributions:**
+
+| Metric | Count | Graph |
+| --- | ---: | :--- |
+| Commits | 183 | `████` |
+| Pull requests | 45 | `███▉` |
+| Issues created | 0 | `` |
+| Issues completed | 0 | `` |
+
+---
+
+## [chisenhale.directory](https://github.com/MrSwitch/chisenhale.directory)
+
+Chisenhale Primary School's PTA Directory website, aka "Little Black Book". Promoting community businesses, of interest to parents and teachers, in recognition for their sponsorship towards the schools PTA fund.
+
+**Active:** Apr 2025 – Nov 2026
+
+**Links:** [Repository](https://github.com/MrSwitch/chisenhale.directory) · [Website](http://chisenhale.directory/) · [Issues](https://github.com/MrSwitch/chisenhale.directory/issues)
+
+**Tags:** `#charity-website`
+
+**Languages:**
+
+`█████████████░░░░░░░░░░███████`
+
+`CSS` 44.8% · `JavaScript` 32.0% · `HTML` 23.2%
+
+**My contributions:**
+
+| Metric | Count | Graph |
+| --- | ---: | :--- |
+| Commits | 57 | `█▎` |
+| Pull requests | 50 | `████▍` |
+| Issues created | 1 | `▏` |
+| Issues completed | 0 | `` |
 
 ---
 
@@ -77,33 +129,6 @@ Drop a `<link type=stylesheet href="adorn.css"/>` and a `<script src="adorn.js"/
 
 ---
 
-## [chisenhale.directory](https://github.com/MrSwitch/chisenhale.directory)
-
-Chisenhale Primary School's PTA Directory website, aka "Little Black Book". Promoting community businesses, of interest to parents and teachers, in recognition for their sponsorship towards the schools PTA fund.
-
-**Active:** Apr 2025 – Nov 2026
-
-**Links:** [Repository](https://github.com/MrSwitch/chisenhale.directory) · [Website](http://chisenhale.directory/) · [Issues](https://github.com/MrSwitch/chisenhale.directory/issues)
-
-**Tags:** `#charity-website`
-
-**Languages:**
-
-`██████████████░░░░░░░░░███████`
-
-`CSS` 46.4% · `JavaScript` 29.6% · `HTML` 24.0%
-
-**My contributions:**
-
-| Metric | Count | Graph |
-| --- | ---: | :--- |
-| Commits | 56 | `█▎` |
-| Pull requests | 49 | `████▎` |
-| Issues created | 1 | `▏` |
-| Issues completed | 0 | `` |
-
----
-
 ## [dare](https://github.com/MrSwitch/dare)
 
 Database and REST
@@ -128,31 +153,6 @@ Database and REST
 | Pull requests | 229 | `████████████████████` |
 | Issues created | 72 | `██████▎` |
 | Issues completed | 60 | `█████▎` |
-
----
-
-## [tricks](https://github.com/MrSwitch/tricks)
-
-Tricks and tips in ES
-
-**Active:** Sept 2015 – Nov 2026
-
-**Links:** [Repository](https://github.com/MrSwitch/tricks) · [Website](https://adodson.com/tricks/) · [Issues](https://github.com/MrSwitch/tricks/issues)
-
-**Languages:**
-
-`██████████████████████████████░`
-
-`JavaScript` 99.1% · `HTML` 0.9%
-
-**My contributions:**
-
-| Metric | Count | Graph |
-| --- | ---: | :--- |
-| Commits | 183 | `████` |
-| Pull requests | 45 | `███▉` |
-| Issues created | 0 | `` |
-| Issues completed | 0 | `` |
 
 ---
 
