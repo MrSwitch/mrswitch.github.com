@@ -7,7 +7,7 @@ title: Projects
 
 Projects created or contributed to by [@MrSwitch](https://github.com/MrSwitch).
 
-_Generated on 2026-11-30 — do not edit by hand, run `npm run projects`._
+_Generated on 2026-12-07 — do not edit by hand, run `npm run projects`._
 
 ## Contribution history
 
@@ -16,24 +16,24 @@ repositories, aggregated anonymously (`█` public commits, `░` private).
 
 | Year | Commits | Private | Graph |
 | --- | ---: | ---: | :--- |
-| 2026 | 133 | 1837 | `█▊░░░░░░░░░░░░░░░░░░░░░░░▎` |
-| 2025 | 76 | 895 | `█░░░░░░░░░░░▍` |
-| 2024 | 54 | 621 | `▋░░░░░░░▉` |
-| 2023 | 60 | 555 | `▊░░░░░░░` |
-| 2022 | 95 | 654 | `█▎░░░░░░░░▎` |
-| 2021 | 104 | 991 | `█▍░░░░░░░░░░░░▋` |
-| 2020 | 108 | 1178 | `█▍░░░░░░░░░░░░░░░` |
-| 2019 | 76 | 706 | `█░░░░░░░░░` |
-| 2018 | 63 | 650 | `▊░░░░░░░░▎` |
-| 2017 | 50 | 454 | `▋░░░░░▊` |
-| 2016 | 179 | 377 | `██▎░░░░▊` |
-| 2015 | 761 | 114 | `█████████▋░▌` |
-| 2014 | 740 | 62 | `█████████▍▊` |
-| 2013 | 531 | 117 | `██████▊░▌` |
+| 2026 | 133 | 1879 | `█▋░░░░░░░░░░░░░░░░░░░░░░░▍` |
+| 2025 | 76 | 895 | `█░░░░░░░░░░░▏` |
+| 2024 | 54 | 621 | `▋░░░░░░░▊` |
+| 2023 | 60 | 555 | `▊░░░░░░▉` |
+| 2022 | 95 | 654 | `█▏░░░░░░░░▏` |
+| 2021 | 104 | 991 | `█▎░░░░░░░░░░░░▍` |
+| 2020 | 108 | 1178 | `█▍░░░░░░░░░░░░░░▋` |
+| 2019 | 76 | 706 | `█░░░░░░░░▊` |
+| 2018 | 63 | 650 | `▊░░░░░░░░▏` |
+| 2017 | 50 | 454 | `▋░░░░░▋` |
+| 2016 | 179 | 377 | `██▎░░░░▋` |
+| 2015 | 761 | 114 | `█████████▌░▍` |
+| 2014 | 740 | 62 | `█████████▎▊` |
+| 2013 | 531 | 117 | `██████▋░▌` |
 | 2012 | 398 | 6 | `█████▏` |
 | 2011 | 123 | 132 | `█▌░▋` |
 
-**All time:** 3551 public commits · 9349 private contributions · 596 pull requests · 136 issues · 67 reviews
+**All time:** 3551 public commits · 9391 private contributions · 596 pull requests · 136 issues · 67 reviews
 
 
 ```mermaid
@@ -56,7 +56,7 @@ pie showData title Commits by project (top 10)
 
 Tricks and tips in ES
 
-**Active:** Sept 2015 – Nov 2026
+**Active:** Sept 2015 – Dec 2026
 
 **Links:** [Repository](https://github.com/MrSwitch/tricks) · [Website](https://adodson.com/tricks/) · [Issues](https://github.com/MrSwitch/tricks/issues)
 
